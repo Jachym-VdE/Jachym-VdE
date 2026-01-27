@@ -18,7 +18,7 @@ print(f"Hi! My name is {name}!")
 ### Interests & focus
 
 -  Aerospace & space systems -
-  *Avionics, systems engineering, telemetry, monitoring, reliability, physics*
+  *Avionics, systems engineering, telemetry, reliability, physics*
 
 -  Hands-on physics & electronics -
   *Measurement, embedded systems, experimental work, physics simulations*
