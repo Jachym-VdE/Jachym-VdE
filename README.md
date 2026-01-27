@@ -29,5 +29,5 @@ print(f"Hi! My name is {name}!")
 ---
 ### My mission
 
-- "To contribute to engineering in a way that expands human capabilities and presence beyond Earth."
+- "To contribute to engineering in a way that expands human capabilities and presence beyond Earth!"
 
