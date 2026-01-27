@@ -27,15 +27,13 @@ print(f"Hi! My name is {name}!")
 ### Skills
 
 -  Computer systems & infrastructure engineering -
-  *Virtualization, networking, storage, backups, monitoring, automation, cybersecurity*
+  *Virtualization, **networking**, **storage**, backups, **server building**, monitoring, automation, cybersecurity*
 
 - Programming -
-  *Python, C, occasionally Assembly*
+  ***Python**, C, occasionally Assembly*
 
 - Operating systems -
-  *Linux (Main OS), Windows*
-
-
+  ***Linux (Main OS)**, Windows*
 
 ---
 ### My mission
