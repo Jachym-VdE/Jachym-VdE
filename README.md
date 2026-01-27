@@ -1,25 +1,22 @@
 # Hi there! I'm Jáchym! 👋
 
-**About me:**
+**About me**
 
 I'm a half **Czech** 🇨🇿, half **Belgian** 🇧🇪 high school student interested in **aerospace engineering (avionics & space systems)** and other **important engineering disciplines**.
 I enjoy working on and learning about **mission-critical systems** combining physics, electronics, and programming! I'm looking forward to contributing to **related projects** in the near future, but currently, I'm working on starting my own community focused hosting company called **Galacti**!
 
-As of now I'm learning 
+
+**Interests & focus**
+
+-  Aerospace & space systems  
+  *Avionics, systems engineering, telemetry, monitoring, reliability*
+
+-  Computer systems & infrastructure engineering  
+  *Virtualization, networking, storage, backups, monitoring, automation*
+
+-  Hands-on physics & electronics  
+  *Measurement, sensors, embedded systems, experiments*
 
 
+My dream is to one day do **my part** in helping the human race expand **among the stars...**
 
-<!--
-**Jachym-VdE/Jachym-VdE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
