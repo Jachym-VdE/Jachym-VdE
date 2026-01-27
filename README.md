@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi there! I'm Jáchym! 👋
+
+**About me:**
+
+I'm a half **Czech** 🇨🇿, half **Belgian** 🇧🇪 high school student interested in **aerospace engineering (avionics & space systems)** and other **important engineering disciplines**.
+I enjoy working on and learning about **mission-critical systems** combining physics, electronics, and programming! I'm looking forward to contributing to **related projects** in the near future, but currently, I'm working on starting my own community focused hosting company called **Galacti**!
+
+As of now I'm learning 
+
+
 
 <!--
 **Jachym-VdE/Jachym-VdE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
