@@ -10,9 +10,9 @@ print(f"Hi! My name is {name}!")
   
 - High school student with a strong interest in **aerospace engineering (avionics & space systems)** and other important engineering disciplines.
 
-   - I enjoy working on systems combining physics, electronics, and software.
+   - Enjoys working on systems combining physics, electronics, and software.
 
-   - Alongside my academic interests, I’m currently building a small, community-focused hosting platform called **Galacti**!
+   - Alongside academic interests, currently building a small, community-focused hosting platform called **Galacti**!
 
 ---
 ### Interests & skills
