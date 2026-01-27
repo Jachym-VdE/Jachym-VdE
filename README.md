@@ -1,22 +1,33 @@
-# Hi there! I'm Jáchym! 👋
+```py
+name = "Jáchym"
+print(f"Hi! My name is {name}!")
+```
 
-**About me**
+---
+### About me
 
-I'm a half **Czech** 🇨🇿, half **Belgian** 🇧🇪 high school student interested in **aerospace engineering (avionics & space systems)** and other **important engineering disciplines**.
-I enjoy working on and learning about **mission-critical systems** combining physics, electronics, and programming! I'm looking forward to contributing to **related projects** in the near future, but currently, I'm working on starting my own community focused hosting company called **Galacti**!
+- Half Czech 🇨🇿, half Belgian 🇧🇪
+  
+- High school student with a strong interest in **aerospace engineering (avionics & space systems)** and other important engineering disciplines.
 
+   - I enjoy working on systems combining physics, electronics, and software.
 
-**Interests & focus**
+   - Alongside my academic interests, I’m currently building a small, community-focused hosting platform called **Galacti**!
 
--  Aerospace & space systems  
-  *Avionics, systems engineering, telemetry, monitoring, reliability*
+---
+### Interests & skills
 
--  Computer systems & infrastructure engineering  
+-  Aerospace & space systems -
+  *Avionics, systems engineering, telemetry, monitoring, reliability, physics*
+
+-  Computer systems & infrastructure engineering -
   *Virtualization, networking, storage, backups, monitoring, automation*
 
--  Hands-on physics & electronics  
-  *Measurement, sensors, embedded systems, experiments*
+-  Hands-on physics & electronics -
+  *Measurement, embedded systems, experimental work, physics simulations*
 
+---
+### My mission
 
-My dream is to one day do **my part** in helping the human race expand **among the stars...**
+- "To contribute to engineering in a way that expands human capabilities and presence beyond Earth."
 
