@@ -21,9 +21,4 @@ print(f"Hi! My name is {name}!")
 
 - Operating systems -
   ***Linux (Main OS)**, Windows*
-
----
-### My mission
-
-- "To contribute to **engineering** in a way that expands humanity's capabilities and presence **beyond Earth!**"
-
+  
